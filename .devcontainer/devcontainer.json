@@ -18,15 +18,15 @@
 	// "secrets": {
 	// 	"DISCORD_APPLICATION_ID": {
 	// 		"description": "Application ID on the General Information page of the Discord app's settings.",
-	// 		"documentationUrl": "https://github.com/ryanlua/disclip/blob/main/CONTRIBUTING.md#getting-app-credentials"
+	// 		"documentationUrl": "https://github.com/ryanlua/disclip/blob/HEAD/CONTRIBUTING.md#getting-app-credentials"
 	// 	},
 	// 	"DISCORD_PUBLIC_KEY": {
 	// 		"description": "Public Key on the General Information page of the Discord app's settings.",
-	// 		"documentationUrl": "https://github.com/ryanlua/disclip/blob/main/CONTRIBUTING.md#getting-app-credentials"
+	// 		"documentationUrl": "https://github.com/ryanlua/disclip/blob/HEAD/CONTRIBUTING.md#getting-app-credentials"
 	// 	},
 	// 	"DISCORD_TOKEN": {
 	// 		"description": "Token on the Bot page of the Discord app's settings.",
-	// 		"documentationUrl": "https://github.com/ryanlua/disclip/blob/main/CONTRIBUTING.md#getting-app-credentials"
+	// 		"documentationUrl": "https://github.com/ryanlua/disclip/blob/HEAD/CONTRIBUTING.md#getting-app-credentials"
 	// 	}
 	// }
 }
