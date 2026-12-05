@@ -5,8 +5,6 @@
 [![GitHub License](https://img.shields.io/github/license/ryanlua/disclip)](LICENSE)
 [![Checked with Biome](https://img.shields.io/badge/Checked_with-Biome-60a5fa?style=flat&logo=biome)](https://biomejs.dev)
 
-Save precious messages and funny moments with Disclip. Turn any Discord message into a high-quality image to share across friends and social media.
-
 Disclip is a [Discord app](https://support-apps.discord.com/hc/en-us/articles/26577510840087) that allows you to save any Discord message as an image, including servers and DMs. Written for [Summer of Making](https://summer.hackclub.com/) and [Converge](https://converge.hackclub.com/) from Hack Club.
 
 ![Example of clipped message using Disclip](assets/message.png)
