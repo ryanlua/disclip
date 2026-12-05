@@ -1,8 +1,8 @@
 # Terms of Service
 
-#### Effective: July 10, 2025
+**Effective: July 10, 2025**
 
-#### Last Updated: July 10, 2025
+**Last Updated: July 10, 2025**
 
 ## 1. Acceptance of Terms
 
