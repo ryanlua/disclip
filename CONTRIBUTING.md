@@ -68,7 +68,7 @@ You will need to configure your Discord app to allow it to be installed on serve
 
 #### Installation Contexts
 
-On the **Installation** page, then under **Installation Contexts** make sure both "User Install" and "Guild Install" are selected.
+On the **Installation** page, under **Installation Contexts**, make sure both "User Install" and "Guild Install" are selected.
 
 ![Installation contexts section on Installation page in App Settings](assets/installation-contexts.png)
 
@@ -97,7 +97,7 @@ In your terminal within the project folder, run the following command:
 npm run register
 ```
 
-The commands will be available in your Discord app after a few minutes. You can test them by typing `/` or right clicking and opening the app context menu in any server or DM where your app is installed. They won't work until you deploy your app to Cloudflare Workers, which we'll do next.
+The commands will be available in your Discord app after a few minutes. You can test them by typing `/` or right-clicking and opening the app context menu in any server or DM where your app is installed. They won't work until you deploy your app to Cloudflare Workers, which we'll do next.
 
 ### Deploying to Cloudflare Workers
 
