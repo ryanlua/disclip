@@ -1,5 +1,5 @@
 {
-	"image": "mcr.microsoft.com/devcontainers/javascript-node:5-26-bookworm",
+	"image": "mcr.microsoft.com/devcontainers/javascript-node:26",
 	"forwardPorts": [8787],
 	"portsAttributes": {
 		"8787": {
