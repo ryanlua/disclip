@@ -35,7 +35,7 @@ You will need to [create a Discord app](https://discord.com/developers/applicati
 
 After you create your app, you'll land on the **General Information** page of the app's settings where you can update basic information about your app like its description and icon.
 
-In your code editor, duplicate `.example.dev.vars` and rename it to `.dev.vars` in the root of the project directory.
+In your code editor, duplicate `.dev.vars.example` and rename it to `.dev.vars` in the root of the project directory.
 
 On your Discord app's settings, enter your app credentials in `.dev.vars`:
 
