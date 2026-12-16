@@ -26,7 +26,7 @@ Navigate to the cloned directory and install dependencies:
 
 ```console
 cd disclip
-npm install
+npm ci
 ```
 
 ### Getting app credentials
