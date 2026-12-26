@@ -3,7 +3,6 @@
 	"name": "disclip",
 	"main": "src/server.js",
 	"compatibility_date": "2026-09-30",
-	"compatibility_flags": ["nodejs_compat"],
 	"observability": {
 		"enabled": true
 	},
